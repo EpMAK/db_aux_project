@@ -1,4 +1,4 @@
-# Task Tracker API (Домашнее задание)
+# Task Tracker API
 
 Проект: `Ермаков_Алексей_ДЗ_ТрекерЗадач`.
 
@@ -26,7 +26,7 @@
 - FastAPI
 - SQLAlchemy 2
 - Alembic
-- PostgreSQL (в Docker Compose), SQLite (локально)
+- PostgreSQL (в Docker Compose)
 - pandas
 - matplotlib + seaborn
 - pytest
@@ -37,7 +37,6 @@
 - `alembic/` - миграции.
 - `tests/` - тесты.
 - `docs/ERD.md` - ERD и связи.
-- `docs/mini_presentation.md` - мини-презентация проекта.
 - `docker-compose.yml` - контейнеры API + PostgreSQL.
 
 ## Запуск локально
